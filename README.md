@@ -16,8 +16,8 @@ Pré-requisitos: [Node.js](https://nodejs.org/) (versão LTS) e o app **Expo Go*
 
 ```bash
 # 1. Clonar o repositório
-git clone https://github.com/wwwwilg/polinize.git
-cd polinize
+git clone https://github.com/wwwwilg/polinize-app.git
+cd polinize-app
 
 # 2. Instalar as dependências
 npm install
