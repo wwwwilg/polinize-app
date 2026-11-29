@@ -105,9 +105,13 @@ Para abrir direto no emulador Android, aperte `a` no terminal.
 | --- | --- | --- |
 | ![Boas-vindas](docs/prints/01-boas-vindas.png) | ![Home](docs/prints/02-home.png) | ![Filtro](docs/prints/03-home-filtro.png) |
 
-| Detalhe | Encomendas (API) | Cadastro |
+| Detalhe | Compra (Alert) | Encomendas (API) |
 | --- | --- | --- |
-| ![Detalhe](docs/prints/04-detalhe.png) | ![API](docs/prints/05-encomendas.png) | ![Cadastro](docs/prints/06-cadastro.png) |
+| ![Detalhe](docs/prints/04-detalhe.png) | ![Compra](docs/prints/04b-comprar.png) | ![API](docs/prints/05-encomendas.png) |
+
+| Cadastro |
+| --- |
+| ![Cadastro](docs/prints/06-cadastro.png) |
 
 ## Créditos das fotos
 
